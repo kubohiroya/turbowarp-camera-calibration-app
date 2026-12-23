@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@kubohiroya/sb3-toolchain": "^0.35.3",
+    "@kubohiroya/sb3-toolchain": "^0.39.0",
     "@kubohiroya/turbowarp-camera-calibration": "^0.21.2",
     "@kubohiroya/turbowarp-camera-source": "^0.26.2",
     "@kubohiroya/turbowarp-qr-display": "^0.8.1",
