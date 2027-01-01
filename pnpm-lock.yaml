@@ -19,8 +19,8 @@ importers:
         specifier: ^0.39.0
         version: 0.39.0(react@18.3.1)(supports-color@7.2.0)
       '@kubohiroya/turbowarp-camera-calibration':
-        specifier: ^0.21.2
-        version: 0.21.2(react@18.3.1)
+        specifier: ^0.21.6
+        version: 0.21.6(react@18.3.1)
       '@kubohiroya/turbowarp-camera-source':
         specifier: ^0.27.0
         version: 0.27.0
@@ -143,12 +143,8 @@ packages:
     resolution: {integrity: sha512-IHJWp9QGjQfGyS/et3YFQgsKwaHqEEFMPJw/yXY6mmcaLiscPdfI9BF1uFEeVzjuQU1aq7EiiaGu2UBDEWoFvQ==}
     engines: {node: '>=24'}
 
-  '@kubohiroya/turbowarp-camera-calibration@0.21.2':
-    resolution: {integrity: sha512-B+QlTZdZY6NmNKjHS0O3qMbBe7kfnwvnnh4KM2raZDfO0mSm3hh1GpEEkOvdlxzBaqTPx9iW5Vh1Lxugsxakig==}
-    engines: {node: '>=24'}
-
-  '@kubohiroya/turbowarp-camera-source@0.25.1':
-    resolution: {integrity: sha512-MTAWn6wyuUf+YIkMotyQUPsUUZi/ps/Tas/H3579OYfctS9tSAOqwL6yH/nGZV233Tlcr+GmQnqkqKe7nuL3/w==}
+  '@kubohiroya/turbowarp-camera-calibration@0.21.6':
+    resolution: {integrity: sha512-GE4ZNeDUhBzHKKTYLGkQYfCxufXovkWEsSk6MhDebuUmLk/XaHz8JaPcY+YQO9gmcJjrw5gxy75voK2dX2RH4g==}
     engines: {node: '>=24'}
 
   '@kubohiroya/turbowarp-camera-source@0.27.0':
@@ -1506,16 +1502,14 @@ snapshots:
 
   '@kubohiroya/turbowarp-app-shell@0.6.1': {}
 
-  '@kubohiroya/turbowarp-camera-calibration@0.21.2(react@18.3.1)':
+  '@kubohiroya/turbowarp-camera-calibration@0.21.6(react@18.3.1)':
     dependencies:
-      '@kubohiroya/turbowarp-camera-source': 0.25.1
+      '@kubohiroya/turbowarp-camera-source': 0.27.0
       '@kubohiroya/turbowarp-extension-data-editor': 0.11.5(react@18.3.1)
       comlink: 4.4.2
     transitivePeerDependencies:
       - react
       - react-dom
-
-  '@kubohiroya/turbowarp-camera-source@0.25.1': {}
 
   '@kubohiroya/turbowarp-camera-source@0.27.0': {}
 
